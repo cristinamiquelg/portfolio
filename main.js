@@ -9,6 +9,24 @@
   var typed = document.querySelectorAll(".type");
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // Volver arriba: visible cuando la portada ya no se ve
+  var cover = document.getElementById("top");
+  var toTop = document.querySelector(".to-top");
+  if (cover && toTop) {
+    toTop.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+      cover.focus({ preventScroll: true });
+    });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        toTop.classList.toggle("show", entries[0].intersectionRatio < 0.5);
+      }, { threshold: [0, 0.5, 1] }).observe(cover);
+    } else {
+      toTop.classList.add("show");
+    }
+  }
+
   if (reduce || !("IntersectionObserver" in window)) {
     items.forEach(function (el) { el.classList.add("in"); });
     typed.forEach(function (el) { el.classList.add("done"); });
