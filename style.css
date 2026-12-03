@@ -1,22 +1,184 @@
+/* Blanco y negro, Inter 16px, sin negritas: la jerarquía la da el layout. */
+
+* {
+  box-sizing: border-box;
+}
+
 html {
   font-family: "Inter", sans-serif;
   font-size: 16px;
+  font-weight: 400;
   line-height: 1.5;
   color: #000;
   background: #fff;
 }
 
 body {
-  margin: 2rem;
-  max-width: 40rem;
+  margin: 0;
 }
 
 h1,
 h2,
 h3 {
+  margin: 0;
   font-size: 1rem;
+  font-weight: 400;
+}
+
+p {
+  margin: 0 0 1.5rem;
+  max-width: 36rem;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 a {
   color: #000;
+}
+
+/* Cada bloque ocupa un viewport completo */
+
+header,
+section {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 2rem;
+}
+
+/* Dos columnas: etiqueta a la izquierda, contenido a la derecha */
+
+section,
+.cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  column-gap: 2rem;
+  align-content: start;
+}
+
+section > *,
+.cover > * {
+  grid-column: 2;
+}
+
+section > h2,
+.cover > h1 {
+  grid-column: 1;
+}
+
+/* Portada: barra arriba, el resto abajo */
+
+header {
+  display: flex;
+  flex-direction: column;
+}
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.cover {
+  margin-top: auto;
+}
+
+.cover > :last-child {
+  margin-bottom: 0;
+}
+
+/* Listas de texto */
+
+section > ul > li {
+  max-width: 36rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Listas en filas alineadas: años | texto (| organización) */
+
+.rows {
+  max-width: 48rem;
+  margin-bottom: 1.5rem;
+}
+
+section > .rows > li {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  column-gap: 1rem;
+  max-width: none;
+  margin-bottom: 0.5rem;
+}
+
+section > .projects > li {
+  grid-template-columns: 4rem minmax(0, 1fr) minmax(0, 1fr);
+}
+
+h3 {
+  margin: 3rem 0 1rem;
+}
+
+h3:first-of-type {
+  margin-top: 0;
+}
+
+@media (max-width: 1100px) {
+  section > .projects > li {
+    grid-template-columns: 4rem minmax(0, 1fr);
+  }
+
+  section > .projects > li > :last-child {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 800px) {
+  header,
+  section {
+    padding: 1.25rem;
+  }
+
+  section,
+  .cover {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  section > *,
+  .cover > *,
+  section > h2,
+  .cover > h1 {
+    grid-column: 1;
+  }
+
+  section > h2,
+  .cover > h1 {
+    margin-bottom: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  section > .rows:not(.projects) > li {
+    grid-template-columns: minmax(0, 1fr);
+    margin-bottom: 1rem;
+  }
+}
+
+/* Fade in lento y secuencial (main.js añade .in al entrar en pantalla) */
+
+.js :is(h1, h2, h3, p, li, .bar > a) {
+  opacity: 0;
+  transition: opacity 1.6s ease;
+}
+
+.js :is(h1, h2, h3, p, li, .bar > a).in {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js :is(h1, h2, h3, p, li, .bar > a) {
+    opacity: 1;
+    transition: none;
+  }
 }

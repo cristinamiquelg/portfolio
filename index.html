@@ -4,78 +4,94 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cristina Miquel Garrido</title>
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
 
-  <p><a href="en/index.html" hreflang="en" lang="en">English</a></p>
+  <header>
+    <div class="bar">
+      <h1>Cristina Miquel Garrido</h1>
+      <a href="en/index.html" hreflang="en" lang="en">English</a>
+    </div>
+    <nav class="cover">
+      <ul>
+        <li><a href="#quien-soy">Quién soy</a></li>
+        <li><a href="#que-hago">Qué hago</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contacto">Contáctame</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <h1>Cristina Miquel Garrido</h1>
+  <section id="quien-soy">
+    <h2>Quién soy</h2>
+    <p>Soy Cristina, Product Manager en el Real Madrid y diseñadora de producto digital. Vivo en Madrid.</p>
+    <p>Estudié el doble grado en Administración de Empresas y Estudios Internacionales en la Universidad Carlos III de Madrid. Después me formé en diseño de producto: un máster en Communication Design en Parsons School of Design y el Product and Startup Studio de Cornell Tech.</p>
+    <p>Me mueven las marcas con alma, construir en abierto, poner a las personas usuarias en el centro, convertir el conocimiento técnico en soluciones innovadoras y las identidades visuales con personalidad propia. Y también los cafés calentitos por la mañana, los azulejos mediterráneos y los atardeceres bonitos.</p>
+    <p>Hablo español, inglés y francés.</p>
+  </section>
 
-  <ul>
-    <li><a href="#quien-soy">Quién soy</a></li>
-    <li><a href="#que-hago">Qué hago</a></li>
-    <li><a href="#proyectos">Proyectos</a></li>
-    <li><a href="#cv">CV</a></li>
-    <li><a href="#contacto">Contáctame</a></li>
-  </ul>
+  <section id="que-hago">
+    <h2>Qué hago</h2>
+    <p>Diseño y gestiono productos digitales. Mi día a día combina visión de negocio, diseño de producto y trabajo con equipos técnicos, creativos y comerciales para convertir necesidades reales en soluciones digitales con valor.</p>
+    <p>En el departamento de Estrategia Digital del Real Madrid lidero el e-commerce oficial del club, impulso la creación del Portal para los miembros del Fan Club y la evolución del área privada de Socios, y aporto la visión de producto a RM Play, la plataforma audiovisual del club.</p>
+    <p>Antes fui Product Owner en Inditex, trabajando en productos internos, y pasé tres años en Manfred entre producto, diseño y marketing.</p>
+  </section>
 
-  <h2 id="quien-soy">Quién soy</h2>
-  <p>Soy Cristina, Product Manager en el Real Madrid y diseñadora de producto digital. Vivo en Madrid.</p>
-  <p>Estudié el doble grado en Administración de Empresas y Estudios Internacionales en la Universidad Carlos III de Madrid. Después me formé en diseño de producto: un máster en Communication Design en Parsons School of Design y el Product and Startup Studio de Cornell Tech.</p>
-  <p>Me mueven las marcas con alma, construir en abierto, poner a las personas usuarias en el centro, convertir el conocimiento técnico en soluciones innovadoras y las identidades visuales con personalidad propia. Y también los cafés calentitos por la mañana, los azulejos mediterráneos y los atardeceres bonitos.</p>
-  <p>Hablo español, inglés y francés.</p>
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <ul class="rows projects">
+      <li><span>2025</span><a href="proyectos/real-madrid-ecommerce.html">Tienda online oficial</a><span>Real Madrid</span></li>
+      <li><span>2025</span><a href="proyectos/real-madrid-fan-club.html">Portal del Fan Club y área de Socios</a><span>Real Madrid</span></li>
+      <li><span>2024</span><a href="proyectos/inditex.html">Productos internos</a><span>Inditex</span></li>
+      <li><span>2022</span><a href="proyectos/manfred-web.html">Web y conversión</a><span>Manfred</span></li>
+      <li><span>2022</span><a href="proyectos/gastronomika.html">Gastronomika</a><span>Proyecto académico, Instituto Tramontana</span></li>
+      <li><span>2022</span><a href="proyectos/netflix-community.html">Netflix Community</a><span>Proyecto académico, Instituto Tramontana</span></li>
+      <li><span>2022</span><a href="proyectos/spotify-connect.html">Spotify Connect</a><span>Proyecto académico</span></li>
+      <li><span>2021</span><a href="proyectos/zara-boost.html">Zara Boost</a><span>Manfred para Zara Tech</span></li>
+      <li><span>2020</span><a href="proyectos/manfred-daily.html">Manfred Daily</a><span>Manfred</span></li>
+    </ul>
+  </section>
 
-  <h2 id="que-hago">Qué hago</h2>
-  <p>Diseño y gestiono productos digitales. Mi día a día combina visión de negocio, diseño de producto y trabajo con equipos técnicos, creativos y comerciales para convertir necesidades reales en soluciones digitales con valor.</p>
-  <p>En el departamento de Estrategia Digital del Real Madrid lidero el e-commerce oficial del club, impulso la creación del Portal para los miembros del Fan Club y la evolución del área privada de Socios, y aporto la visión de producto a RM Play, la plataforma audiovisual del club.</p>
-  <p>Antes fui Product Owner en Inditex, trabajando en productos internos, y pasé tres años en Manfred entre producto, diseño y marketing.</p>
+  <section id="cv">
+    <h2>CV</h2>
+    <h3>Experiencia</h3>
+    <ul class="rows">
+      <li><span>2025 – hoy</span><span>Product Manager, Real Madrid C.F.</span></li>
+      <li><span>2024 – 2025</span><span>Product Owner, Inditex</span></li>
+      <li><span>2022 – 2023</span><span>Product Design &amp; Communication, Manfred</span></li>
+      <li><span>2020 – 2022</span><span>Marketing &amp; Communication, Manfred</span></li>
+      <li><span>2016 – 2021</span><span>Presidenta, vicepresidenta y responsable de eventos, Start UC3M</span></li>
+    </ul>
+    <h3>Formación</h3>
+    <ul class="rows">
+      <li><span>2023 – 2024</span><span>Máster en Communication Design (Product), Parsons School of Design – The New School</span></li>
+      <li><span>2023 – 2024</span><span>Product and Startup Studio, Cornell Tech</span></li>
+      <li><span>2022</span><span>Introducción al Diseño de Interacción, Instituto Tramontana</span></li>
+      <li><span>2021</span><span>Designing Product Families: From Strategy to Implementation, MIT Professional Education</span></li>
+      <li><span>2016 – 2021</span><span>Doble Grado en Administración de Empresas y Estudios Internacionales, Universidad Carlos III de Madrid</span></li>
+    </ul>
+    <h3>Idiomas</h3>
+    <ul class="rows">
+      <li><span>Español</span><span>Nativo</span></li>
+      <li><span>Inglés</span><span>Profesional (C1)</span></li>
+      <li><span>Francés</span><span>Profesional (B2)</span></li>
+    </ul>
+  </section>
 
-  <h2 id="proyectos">Proyectos</h2>
-  <ul>
-    <li><a href="proyectos/real-madrid-ecommerce.html">Tienda online oficial</a> — Real Madrid, 2025</li>
-    <li><a href="proyectos/real-madrid-fan-club.html">Portal del Fan Club y área de Socios</a> — Real Madrid, 2025</li>
-    <li><a href="proyectos/inditex.html">Productos internos</a> — Inditex, 2024</li>
-    <li><a href="proyectos/manfred-web.html">Web y conversión</a> — Manfred, 2022</li>
-    <li><a href="proyectos/gastronomika.html">Gastronomika</a> — Proyecto académico, Instituto Tramontana, 2022</li>
-    <li><a href="proyectos/netflix-community.html">Netflix Community</a> — Proyecto académico, Instituto Tramontana, 2022</li>
-    <li><a href="proyectos/spotify-connect.html">Spotify Connect</a> — Proyecto académico, 2022</li>
-    <li><a href="proyectos/zara-boost.html">Zara Boost</a> — Manfred para Zara Tech, 2021</li>
-    <li><a href="proyectos/manfred-daily.html">Manfred Daily</a> — Manfred, 2020</li>
-  </ul>
-
-  <h2 id="cv">CV</h2>
-  <h3>Experiencia</h3>
-  <ul>
-    <li>2025 – hoy · Product Manager, Real Madrid C.F.</li>
-    <li>2024 – 2025 · Product Owner, Inditex</li>
-    <li>2022 – 2023 · Product Design &amp; Communication, Manfred</li>
-    <li>2020 – 2022 · Marketing &amp; Communication, Manfred</li>
-    <li>2016 – 2021 · Presidenta, vicepresidenta y responsable de eventos, Start UC3M</li>
-  </ul>
-  <h3>Formación</h3>
-  <ul>
-    <li>2023 – 2024 · Máster en Communication Design (Product), Parsons School of Design – The New School</li>
-    <li>2023 – 2024 · Product and Startup Studio, Cornell Tech</li>
-    <li>2022 · Introducción al Diseño de Interacción, Instituto Tramontana</li>
-    <li>2021 · Designing Product Families: From Strategy to Implementation, MIT Professional Education</li>
-    <li>2016 – 2021 · Doble Grado en Administración de Empresas y Estudios Internacionales, Universidad Carlos III de Madrid</li>
-  </ul>
-  <h3>Idiomas</h3>
-  <ul>
-    <li>Español — nativo</li>
-    <li>Inglés — profesional (C1)</li>
-    <li>Francés — profesional (B2)</li>
-  </ul>
-
-  <h2 id="contacto">Contáctame</h2>
-  <ul>
-    <li><a href="mailto:crismiquelg@gmail.com">crismiquelg@gmail.com</a></li>
-    <li><a href="https://www.linkedin.com/in/cristinamiquelgarrido">LinkedIn</a></li>
-  </ul>
+  <section id="contacto">
+    <h2>Contáctame</h2>
+    <ul>
+      <li><a href="mailto:crismiquelg@gmail.com">crismiquelg@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/cristinamiquelgarrido">LinkedIn</a></li>
+    </ul>
+  </section>
 
 </body>
 </html>
